@@ -1,0 +1,50 @@
+[
+    {
+        "id": "SMD101",
+        "subject_code": "SMD101",
+        "subject_name": "Introduction to Digital Syllabus Management",
+        "lecturer": "Dr. Minh Nguyen",
+        "department": "Information Systems",
+        "year": "2025",
+        "status": "Published",
+        "clo": "Understand syllabus structure; use the platform; track version history.",
+        "plo": "PLO1, PLO3",
+        "prerequisites": "None",
+        "assessment": "Quiz 20%, Assignment 30%, Final Exam 50%",
+        "materials": "Lecture slides, policy handbook, LMS links",
+        "summary": "Foundational course introducing digital syllabus management and academic workflows.",
+        "created_at": "2026-04-16 09:00:00"
+    },
+    {
+        "id": "SWE201",
+        "subject_code": "SWE201",
+        "subject_name": "Software Requirements Engineering",
+        "lecturer": "Ms. Lan Pham",
+        "department": "Software Engineering",
+        "year": "2026",
+        "status": "Pending Review",
+        "clo": "Write use cases; define functional and non-functional requirements.",
+        "plo": "PLO2, PLO4",
+        "prerequisites": "Programming Fundamentals",
+        "assessment": "Project 40%, Midterm 20%, Final 40%",
+        "materials": "SRS templates, UML handbook",
+        "summary": "Covers requirement elicitation, analysis, specification, and validation.",
+        "created_at": "2026-04-16 09:30:00"
+    },
+    {
+        "id": "AI305",
+        "subject_code": "AI305",
+        "subject_name": "Applied AI for Education",
+        "lecturer": "Mr. Quang Le",
+        "department": "Computer Science",
+        "year": "2026",
+        "status": "Draft",
+        "clo": "Apply NLP tools; compare syllabus versions; generate summaries.",
+        "plo": "PLO3, PLO5",
+        "prerequisites": "Machine Learning Basics",
+        "assessment": "Lab 30%, Project 30%, Final 40%",
+        "materials": "Research papers, Python notebooks",
+        "summary": "Explores AI-assisted analysis, similarity detection, and educational automation.",
+        "created_at": "2026-04-16 10:00:00"
+    }
+]
